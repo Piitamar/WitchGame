@@ -1,0 +1,1339 @@
+fileFormatVersion: 2
+guid: 84fe89e4d127a5244ac4055714d308af
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6048114517872442649
+    second: Cozy Purple-Roofed Pixel Cottage 1_0
+  - first:
+      213: -8944140861338512087
+    second: Cozy Purple-Roofed Pixel Cottage 1_1
+  - first:
+      213: 5819007514793957188
+    second: Cozy Purple-Roofed Pixel Cottage 1_2
+  - first:
+      213: 8053287474818618863
+    second: Cozy Purple-Roofed Pixel Cottage 1_3
+  - first:
+      213: -2989134183797480747
+    second: Cozy Purple-Roofed Pixel Cottage 1_4
+  - first:
+      213: 7406464782485002137
+    second: Cozy Purple-Roofed Pixel Cottage 1_5
+  - first:
+      213: 8066390051387299602
+    second: Cozy Purple-Roofed Pixel Cottage 1_6
+  - first:
+      213: -3816408717259194359
+    second: Cozy Purple-Roofed Pixel Cottage 1_7
+  - first:
+      213: -3172565522721264847
+    second: Cozy Purple-Roofed Pixel Cottage 1_8
+  - first:
+      213: 5574343192697620367
+    second: Cozy Purple-Roofed Pixel Cottage 1_9
+  - first:
+      213: -1837937581697556677
+    second: Cozy Purple-Roofed Pixel Cottage 1_10
+  - first:
+      213: -5614129489472558459
+    second: Cozy Purple-Roofed Pixel Cottage 1_11
+  - first:
+      213: -1411279272958734464
+    second: Cozy Purple-Roofed Pixel Cottage 1_12
+  - first:
+      213: 760662227994407879
+    second: Cozy Purple-Roofed Pixel Cottage 1_13
+  - first:
+      213: 6695421992772455517
+    second: Cozy Purple-Roofed Pixel Cottage 1_14
+  - first:
+      213: 3096057223962433797
+    second: Cozy Purple-Roofed Pixel Cottage 1_15
+  - first:
+      213: 3192075343518372560
+    second: Cozy Purple-Roofed Pixel Cottage 1_16
+  - first:
+      213: -6118952539264277846
+    second: Cozy Purple-Roofed Pixel Cottage 1_17
+  - first:
+      213: 7550623207495607229
+    second: Cozy Purple-Roofed Pixel Cottage 1_18
+  - first:
+      213: -1589222944059327637
+    second: Cozy Purple-Roofed Pixel Cottage 1_19
+  - first:
+      213: 6448753464985033641
+    second: Cozy Purple-Roofed Pixel Cottage 1_20
+  - first:
+      213: -7630788697058348751
+    second: Cozy Purple-Roofed Pixel Cottage 1_21
+  - first:
+      213: -5129950446376029593
+    second: Cozy Purple-Roofed Pixel Cottage 1_22
+  - first:
+      213: -3124766885315951540
+    second: Cozy Purple-Roofed Pixel Cottage 1_23
+  - first:
+      213: 1459753999195637125
+    second: Cozy Purple-Roofed Pixel Cottage 1_24
+  - first:
+      213: -8728302665970584851
+    second: Cozy Purple-Roofed Pixel Cottage 1_25
+  - first:
+      213: 4784111116720240921
+    second: Cozy Purple-Roofed Pixel Cottage 1_26
+  - first:
+      213: 3827180211057427683
+    second: Cozy Purple-Roofed Pixel Cottage 1_27
+  - first:
+      213: -3487834602384980739
+    second: Cozy Purple-Roofed Pixel Cottage 1_28
+  - first:
+      213: -4522785948912345204
+    second: Cozy Purple-Roofed Pixel Cottage 1_29
+  - first:
+      213: -4716423834356424254
+    second: Cozy Purple-Roofed Pixel Cottage 1_30
+  - first:
+      213: 6734027430311348988
+    second: Cozy Purple-Roofed Pixel Cottage 1_31
+  - first:
+      213: -1164589578989212141
+    second: Cozy Purple-Roofed Pixel Cottage 1_32
+  - first:
+      213: 2578549739574576897
+    second: Cozy Purple-Roofed Pixel Cottage 1_33
+  - first:
+      213: -6043727699780926123
+    second: Cozy Purple-Roofed Pixel Cottage 1_34
+  - first:
+      213: 5459398562269383045
+    second: Cozy Purple-Roofed Pixel Cottage 1_35
+  - first:
+      213: 5276865757685151880
+    second: Cozy Purple-Roofed Pixel Cottage 1_36
+  - first:
+      213: 5675777922780687810
+    second: Cozy Purple-Roofed Pixel Cottage 1_37
+  - first:
+      213: -760425707416794086
+    second: Cozy Purple-Roofed Pixel Cottage 1_38
+  - first:
+      213: -6310926612316278665
+    second: Cozy Purple-Roofed Pixel Cottage 1_39
+  - first:
+      213: -3411925096821338182
+    second: Cozy Purple-Roofed Pixel Cottage 1_40
+  - first:
+      213: -8247967254824514622
+    second: Cozy Purple-Roofed Pixel Cottage 1_41
+  - first:
+      213: -8325970353220356985
+    second: Cozy Purple-Roofed Pixel Cottage 1_42
+  - first:
+      213: -8451480246314734831
+    second: Cozy Purple-Roofed Pixel Cottage 1_43
+  - first:
+      213: -108111776784068805
+    second: Cozy Purple-Roofed Pixel Cottage 1_44
+  - first:
+      213: 4512436059990026070
+    second: Cozy Purple-Roofed Pixel Cottage 1_45
+  - first:
+      213: -2835846873641330690
+    second: Cozy Purple-Roofed Pixel Cottage 1_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_0
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 909
+        width: 89
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d7ba61c183fe350800000000000000
+      internalID: 6048114517872442649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_1
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 959
+        width: 67
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9259cd2564700e380800000000000000
+      internalID: -8944140861338512087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_2
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 954
+        width: 43
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4475f98118441c050800000000000000
+      internalID: 5819007514793957188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_3
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 973
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe59aaa4a4603cf60800000000000000
+      internalID: 8053287474818618863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_4
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 959
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d226c40c467486d0800000000000000
+      internalID: -2989134183797480747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_5
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 957
+        width: 44
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99795718a7c09c660800000000000000
+      internalID: 7406464782485002137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_6
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 959
+        width: 109
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2175fa0a30391ff60800000000000000
+      internalID: 8066390051387299602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_7
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 959
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900cf0aed74690bc0800000000000000
+      internalID: -3816408717259194359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_8
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 969
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b2c8f4778c8f3d0800000000000000
+      internalID: -3172565522721264847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_9
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 957
+        width: 55
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87cbd0899b0c5d40800000000000000
+      internalID: 5574343192697620367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_10
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 0
+        width: 1477
+        height: 962
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f939bd1855e76e0800000000000000
+      internalID: -1837937581697556677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_11
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 953
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a61f869fa9612b0800000000000000
+      internalID: -5614129489472558459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_12
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 958
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f4c608af02a6ce0800000000000000
+      internalID: -1411279272958734464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_13
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 927
+        width: 41
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3f9a5244a6e8a00800000000000000
+      internalID: 760662227994407879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_14
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 959
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c4a8c14daeaec50800000000000000
+      internalID: 6695421992772455517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_15
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 958
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509109e34a767fa20800000000000000
+      internalID: 3096057223962433797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_16
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 931
+        width: 43
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d212b2dc978c4c20800000000000000
+      internalID: 3192075343518372560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_17
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 949
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2adabc51d151ba0800000000000000
+      internalID: -6118952539264277846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_18
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 735
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3a8936dc339c860800000000000000
+      internalID: 7550623207495607229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_19
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 723
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b71760722f1f9e0800000000000000
+      internalID: -1589222944059327637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_20
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 599
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab90840c139e7950800000000000000
+      internalID: 6448753464985033641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_21
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 518
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13175c31c1ef91690800000000000000
+      internalID: -7630788697058348751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_22
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 517
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7627668af31cec8b0800000000000000
+      internalID: -5129950446376029593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_23
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 479
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44c6d2d21992a4d0800000000000000
+      internalID: -3124766885315951540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_24
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 497
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58503853786124410800000000000000
+      internalID: 1459753999195637125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_25
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 437
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de27ab648f6ded680800000000000000
+      internalID: -8728302665970584851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_26
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 415
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9197b1e96b3946240800000000000000
+      internalID: 4784111116720240921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_27
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 403
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e48b7bef10ec1530800000000000000
+      internalID: 3827180211057427683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_28
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 331
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4078198e8b89fc0800000000000000
+      internalID: -3487834602384980739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_29
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 337
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f93f76426db31c0800000000000000
+      internalID: -4522785948912345204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_30
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 339
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c1eff6e285eb8eb0800000000000000
+      internalID: -4716423834356424254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_31
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 337
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfac17bf442147d50800000000000000
+      internalID: 6734027430311348988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_32
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 337
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ee93bb2fb86dfe0800000000000000
+      internalID: -1164589578989212141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_33
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 305
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107c40f8359d8c320800000000000000
+      internalID: 2578549739574576897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_34
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 279
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5558e579dad502ca0800000000000000
+      internalID: -6043727699780926123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_35
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 255
+        width: 9
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5894857311ea3cb40800000000000000
+      internalID: 5459398562269383045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_36
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 287
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888fe36d2713b3940800000000000000
+      internalID: 5276865757685151880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_37
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 250
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cde85ff2f964ce40800000000000000
+      internalID: 5675777922780687810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_38
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 257
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1cc85719dc6275f0800000000000000
+      internalID: -760425707416794086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_39
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 232
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770345dcea51b68a0800000000000000
+      internalID: -6310926612316278665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_40
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 222
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf49bb933866a0d0800000000000000
+      internalID: -3411925096821338182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_41
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 209
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb81293b75598d80800000000000000
+      internalID: -8247967254824514622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_42
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 197
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784fddd9316347c80800000000000000
+      internalID: -8325970353220356985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_43
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 209
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11bed2c6e7f46ba80800000000000000
+      internalID: -8451480246314734831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_44
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 175
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3fcfbc69e8ef7ef0800000000000000
+      internalID: -108111776784068805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_45
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 108
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6576e5b40b46f9e30800000000000000
+      internalID: 4512436059990026070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cozy Purple-Roofed Pixel Cottage 1_46
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 137
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7d43b1b4c05a8d0800000000000000
+      internalID: -2835846873641330690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cozy Purple-Roofed Pixel Cottage 1_0: 6048114517872442649
+      Cozy Purple-Roofed Pixel Cottage 1_1: -8944140861338512087
+      Cozy Purple-Roofed Pixel Cottage 1_10: -1837937581697556677
+      Cozy Purple-Roofed Pixel Cottage 1_11: -5614129489472558459
+      Cozy Purple-Roofed Pixel Cottage 1_12: -1411279272958734464
+      Cozy Purple-Roofed Pixel Cottage 1_13: 760662227994407879
+      Cozy Purple-Roofed Pixel Cottage 1_14: 6695421992772455517
+      Cozy Purple-Roofed Pixel Cottage 1_15: 3096057223962433797
+      Cozy Purple-Roofed Pixel Cottage 1_16: 3192075343518372560
+      Cozy Purple-Roofed Pixel Cottage 1_17: -6118952539264277846
+      Cozy Purple-Roofed Pixel Cottage 1_18: 7550623207495607229
+      Cozy Purple-Roofed Pixel Cottage 1_19: -1589222944059327637
+      Cozy Purple-Roofed Pixel Cottage 1_2: 5819007514793957188
+      Cozy Purple-Roofed Pixel Cottage 1_20: 6448753464985033641
+      Cozy Purple-Roofed Pixel Cottage 1_21: -7630788697058348751
+      Cozy Purple-Roofed Pixel Cottage 1_22: -5129950446376029593
+      Cozy Purple-Roofed Pixel Cottage 1_23: -3124766885315951540
+      Cozy Purple-Roofed Pixel Cottage 1_24: 1459753999195637125
+      Cozy Purple-Roofed Pixel Cottage 1_25: -8728302665970584851
+      Cozy Purple-Roofed Pixel Cottage 1_26: 4784111116720240921
+      Cozy Purple-Roofed Pixel Cottage 1_27: 3827180211057427683
+      Cozy Purple-Roofed Pixel Cottage 1_28: -3487834602384980739
+      Cozy Purple-Roofed Pixel Cottage 1_29: -4522785948912345204
+      Cozy Purple-Roofed Pixel Cottage 1_3: 8053287474818618863
+      Cozy Purple-Roofed Pixel Cottage 1_30: -4716423834356424254
+      Cozy Purple-Roofed Pixel Cottage 1_31: 6734027430311348988
+      Cozy Purple-Roofed Pixel Cottage 1_32: -1164589578989212141
+      Cozy Purple-Roofed Pixel Cottage 1_33: 2578549739574576897
+      Cozy Purple-Roofed Pixel Cottage 1_34: -6043727699780926123
+      Cozy Purple-Roofed Pixel Cottage 1_35: 5459398562269383045
+      Cozy Purple-Roofed Pixel Cottage 1_36: 5276865757685151880
+      Cozy Purple-Roofed Pixel Cottage 1_37: 5675777922780687810
+      Cozy Purple-Roofed Pixel Cottage 1_38: -760425707416794086
+      Cozy Purple-Roofed Pixel Cottage 1_39: -6310926612316278665
+      Cozy Purple-Roofed Pixel Cottage 1_4: -2989134183797480747
+      Cozy Purple-Roofed Pixel Cottage 1_40: -3411925096821338182
+      Cozy Purple-Roofed Pixel Cottage 1_41: -8247967254824514622
+      Cozy Purple-Roofed Pixel Cottage 1_42: -8325970353220356985
+      Cozy Purple-Roofed Pixel Cottage 1_43: -8451480246314734831
+      Cozy Purple-Roofed Pixel Cottage 1_44: -108111776784068805
+      Cozy Purple-Roofed Pixel Cottage 1_45: 4512436059990026070
+      Cozy Purple-Roofed Pixel Cottage 1_46: -2835846873641330690
+      Cozy Purple-Roofed Pixel Cottage 1_5: 7406464782485002137
+      Cozy Purple-Roofed Pixel Cottage 1_6: 8066390051387299602
+      Cozy Purple-Roofed Pixel Cottage 1_7: -3816408717259194359
+      Cozy Purple-Roofed Pixel Cottage 1_8: -3172565522721264847
+      Cozy Purple-Roofed Pixel Cottage 1_9: 5574343192697620367
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,937 @@
+fileFormatVersion: 2
+guid: 2c4b271f0cde779409074971a68745b9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1409903983168734203
+    second: Pastel Cream Magic Sprite Sheet_0
+  - first:
+      213: 6617279411752270269
+    second: Pastel Cream Magic Sprite Sheet_1
+  - first:
+      213: 7383130057626214276
+    second: Pastel Cream Magic Sprite Sheet_2
+  - first:
+      213: 690581623400805798
+    second: Pastel Cream Magic Sprite Sheet_3
+  - first:
+      213: 626170517585476762
+    second: Pastel Cream Magic Sprite Sheet_4
+  - first:
+      213: 8500806264143265235
+    second: Pastel Cream Magic Sprite Sheet_5
+  - first:
+      213: -5068832422274274080
+    second: Pastel Cream Magic Sprite Sheet_6
+  - first:
+      213: -1815754897709871871
+    second: Pastel Cream Magic Sprite Sheet_7
+  - first:
+      213: 4240983463408286248
+    second: Pastel Cream Magic Sprite Sheet_8
+  - first:
+      213: 4395250449039049221
+    second: Pastel Cream Magic Sprite Sheet_9
+  - first:
+      213: 1584283821677398555
+    second: Pastel Cream Magic Sprite Sheet_10
+  - first:
+      213: -2671786730040791018
+    second: Pastel Cream Magic Sprite Sheet_11
+  - first:
+      213: -816990685620075874
+    second: Pastel Cream Magic Sprite Sheet_12
+  - first:
+      213: 3838002689573334707
+    second: Pastel Cream Magic Sprite Sheet_13
+  - first:
+      213: -4167324939353364823
+    second: Pastel Cream Magic Sprite Sheet_14
+  - first:
+      213: -1841280522863283850
+    second: Pastel Cream Magic Sprite Sheet_15
+  - first:
+      213: -2186167172192828409
+    second: Pastel Cream Magic Sprite Sheet_16
+  - first:
+      213: -3892739748288535898
+    second: Pastel Cream Magic Sprite Sheet_17
+  - first:
+      213: 9007292196728899175
+    second: Pastel Cream Magic Sprite Sheet_18
+  - first:
+      213: -3512865896641267401
+    second: Pastel Cream Magic Sprite Sheet_19
+  - first:
+      213: 723619970335343966
+    second: Pastel Cream Magic Sprite Sheet_20
+  - first:
+      213: -7183492371370625100
+    second: Pastel Cream Magic Sprite Sheet_21
+  - first:
+      213: 903482661737856288
+    second: Pastel Cream Magic Sprite Sheet_22
+  - first:
+      213: -6928319891335732176
+    second: Pastel Cream Magic Sprite Sheet_23
+  - first:
+      213: -4460685274924584079
+    second: Pastel Cream Magic Sprite Sheet_24
+  - first:
+      213: 448282516045850661
+    second: Pastel Cream Magic Sprite Sheet_25
+  - first:
+      213: 3425674431555608334
+    second: Pastel Cream Magic Sprite Sheet_26
+  - first:
+      213: -2577093834530299314
+    second: Pastel Cream Magic Sprite Sheet_27
+  - first:
+      213: 2921455566969702709
+    second: Pastel Cream Magic Sprite Sheet_28
+  - first:
+      213: -6088239506963827077
+    second: Pastel Cream Magic Sprite Sheet_29
+  - first:
+      213: 3538776384642184311
+    second: Pastel Cream Magic Sprite Sheet_30
+  - first:
+      213: -7413798195897358974
+    second: Pastel Cream Magic Sprite Sheet_31
+  - first:
+      213: -8017915794888424405
+    second: Pastel Cream Magic Sprite Sheet_32
+  - first:
+      213: 4200649641101988703
+    second: Pastel Cream Magic Sprite Sheet_33
+  - first:
+      213: -190425557910633262
+    second: Pastel Cream Magic Sprite Sheet_34
+  - first:
+      213: -3943214490474707075
+    second: Pastel Cream Magic Sprite Sheet_35
+  - first:
+      213: 4477728774767993190
+    second: Pastel Cream Magic Sprite Sheet_36
+  - first:
+      213: 1795320305165424160
+    second: Pastel Cream Magic Sprite Sheet_37
+  - first:
+      213: -8520543383279266754
+    second: Pastel Cream Magic Sprite Sheet_38
+  - first:
+      213: 1300908603677251901
+    second: Pastel Cream Magic Sprite Sheet_39
+  - first:
+      213: -6527163645709249434
+    second: Pastel Cream Magic Sprite Sheet_40
+  - first:
+      213: 613275765237432845
+    second: Pastel Cream Magic Sprite Sheet_41
+  - first:
+      213: -2589494185662138998
+    second: Pastel Cream Magic Sprite Sheet_42
+  - first:
+      213: 264437541125256242
+    second: Pastel Cream Magic Sprite Sheet_43
+  - first:
+      213: -4266210233202177587
+    second: Pastel Cream Magic Sprite Sheet_44
+  - first:
+      213: -4511407248584654783
+    second: Pastel Cream Magic Sprite Sheet_45
+  - first:
+      213: 950592758417642360
+    second: Pastel Cream Magic Sprite Sheet_46
+  - first:
+      213: 746314567195332236
+    second: Pastel Cream Magic Sprite Sheet_47
+  - first:
+      213: -4848063944522327296
+    second: Pastel Cream Magic Sprite Sheet_48
+  - first:
+      213: 1993534909324476557
+    second: Pastel Cream Magic Sprite Sheet_49
+  - first:
+      213: -8255571807927145014
+    second: Pastel Cream Magic Sprite Sheet_50
+  - first:
+      213: -7982996244114327653
+    second: Pastel Cream Magic Sprite Sheet_51
+  - first:
+      213: -3637699078607934622
+    second: Pastel Cream Magic Sprite Sheet_52
+  - first:
+      213: -2878879248492698233
+    second: Pastel Cream Magic Sprite Sheet_53
+  - first:
+      213: 6864397495939809667
+    second: Pastel Cream Magic Sprite Sheet_54
+  - first:
+      213: 4530595314290881761
+    second: Pastel Cream Magic Sprite Sheet_55
+  - first:
+      213: -4210765189014919234
+    second: Pastel Cream Magic Sprite Sheet_56
+  - first:
+      213: 3461486715737447314
+    second: Pastel Cream Magic Sprite Sheet_57
+  - first:
+      213: 8578412117124401452
+    second: Pastel Cream Magic Sprite Sheet_58
+  - first:
+      213: -6625553859613268868
+    second: Pastel Cream Magic Sprite Sheet_59
+  - first:
+      213: -2421485661547925134
+    second: Pastel Cream Magic Sprite Sheet_60
+  - first:
+      213: 3152844339588593148
+    second: Pastel Cream Magic Sprite Sheet_61
+  - first:
+      213: 8692448968115935583
+    second: Pastel Cream Magic Sprite Sheet_62
+  - first:
+      213: -285965996232312519
+    second: Pastel Cream Magic Sprite Sheet_63
+  - first:
+      213: -539053512733104584
+    second: Pastel Cream Magic Sprite Sheet_64
+  - first:
+      213: 7724625744612923984
+    second: Pastel Cream Magic Sprite Sheet_65
+  - first:
+      213: -4132365341658902589
+    second: Pastel Cream Magic Sprite Sheet_66
+  - first:
+      213: -3488312266267581489
+    second: Pastel Cream Magic Sprite Sheet_67
+  - first:
+      213: -9016082767084842975
+    second: Pastel Cream Magic Sprite Sheet_68
+  - first:
+      213: -8731202735552857755
+    second: Pastel Cream Magic Sprite Sheet_69
+  - first:
+      213: -5664104911516399657
+    second: Pastel Cream Magic Sprite Sheet_70
+  - first:
+      213: -2735540623269089375
+    second: Pastel Cream Magic Sprite Sheet_71
+  - first:
+      213: -7388095950913023911
+    second: Pastel Cream Magic Sprite Sheet_72
+  - first:
+      213: -8734861473313814744
+    second: Pastel Cream Magic Sprite Sheet_73
+  - first:
+      213: 8156039415787885315
+    second: Pastel Cream Magic Sprite Sheet_74
+  - first:
+      213: -3918736144786440957
+    second: Pastel Cream Magic Sprite Sheet_75
+  - first:
+      213: 112347521738972332
+    second: Pastel Cream Magic Sprite Sheet_76
+  - first:
+      213: 5681756434320055611
+    second: Pastel Cream Magic Sprite Sheet_77
+  - first:
+      213: -1040474540280206610
+    second: Pastel Cream Magic Sprite Sheet_78
+  - first:
+      213: -6135655979517121983
+    second: Pastel Cream Magic Sprite Sheet_79
+  - first:
+      213: 6945907381415890462
+    second: Pastel Cream Magic Sprite Sheet_80
+  - first:
+      213: -38270181717644270
+    second: Pastel Cream Magic Sprite Sheet_81
+  - first:
+      213: -4262930088338273273
+    second: Pastel Cream Magic Sprite Sheet_82
+  - first:
+      213: -6483742246427100937
+    second: Pastel Cream Magic Sprite Sheet_83
+  - first:
+      213: 4434212099212577163
+    second: Pastel Cream Magic Sprite Sheet_84
+  - first:
+      213: 1833885711530715494
+    second: Pastel Cream Magic Sprite Sheet_85
+  - first:
+      213: 1058574949178768753
+    second: Pastel Cream Magic Sprite Sheet_86
+  - first:
+      213: -8106935304863757639
+    second: Pastel Cream Magic Sprite Sheet_87
+  - first:
+      213: 8626450168118940652
+    second: Pastel Cream Magic Sprite Sheet_88
+  - first:
+      213: -1415228895544015071
+    second: Pastel Cream Magic Sprite Sheet_89
+  - first:
+      213: -2925031447609170922
+    second: Pastel Cream Magic Sprite Sheet_90
+  - first:
+      213: -4104963101880312397
+    second: Pastel Cream Magic Sprite Sheet_91
+  - first:
+      213: 2097801815553955715
+    second: Pastel Cream Magic Sprite Sheet_92
+  - first:
+      213: 6618577259727558703
+    second: Pastel Cream Magic Sprite Sheet_93
+  - first:
+      213: 8905512849556899225
+    second: Pastel Cream Magic Sprite Sheet_94
+  - first:
+      213: -4690483852757215338
+    second: Pastel Cream Magic Sprite Sheet_95
+  - first:
+      213: 3671399652138484396
+    second: Pastel Cream Magic Sprite Sheet_96
+  - first:
+      213: -6596025394063563493
+    second: Pastel Cream Magic Sprite Sheet_97
+  - first:
+      213: 4967510044786860716
+    second: Pastel Cream Magic Sprite Sheet_98
+  - first:
+      213: -4527488551508456778
+    second: Pastel Cream Magic Sprite Sheet_99
+  - first:
+      213: -8293836618172454942
+    second: Pastel Cream Magic Sprite Sheet_100
+  - first:
+      213: -3746188215104141723
+    second: Pastel Cream Magic Sprite Sheet_101
+  - first:
+      213: 5662650107924991416
+    second: Pastel Cream Magic Sprite Sheet_102
+  - first:
+      213: 6125794488044154850
+    second: Pastel Cream Magic Sprite Sheet_103
+  - first:
+      213: 7211180926714567531
+    second: Pastel Cream Magic Sprite Sheet_104
+  - first:
+      213: -3092070171029152902
+    second: Pastel Cream Magic Sprite Sheet_105
+  - first:
+      213: -3164778083856644061
+    second: Pastel Cream Magic Sprite Sheet_106
+  - first:
+      213: -7705677457684095683
+    second: Pastel Cream Magic Sprite Sheet_107
+  - first:
+      213: -185630606484447722
+    second: Pastel Cream Magic Sprite Sheet_108
+  - first:
+      213: 7789805779389693012
+    second: Pastel Cream Magic Sprite Sheet_109
+  - first:
+      213: 3347963480345865084
+    second: Pastel Cream Magic Sprite Sheet_110
+  - first:
+      213: -3196690834347456534
+    second: Pastel Cream Magic Sprite Sheet_111
+  - first:
+      213: 5471177024811832177
+    second: Pastel Cream Magic Sprite Sheet_112
+  - first:
+      213: 824598220065347055
+    second: Pastel Cream Magic Sprite Sheet_113
+  - first:
+      213: -1612619856494051634
+    second: Pastel Cream Magic Sprite Sheet_114
+  - first:
+      213: -7045242370366892117
+    second: Pastel Cream Magic Sprite Sheet_115
+  - first:
+      213: -194318722049819503
+    second: Pastel Cream Magic Sprite Sheet_116
+  - first:
+      213: -3785336245378781806
+    second: Pastel Cream Magic Sprite Sheet_117
+  - first:
+      213: 7284999474096892405
+    second: Pastel Cream Magic Sprite Sheet_118
+  - first:
+      213: 4834371479509356922
+    second: Pastel Cream Magic Sprite Sheet_119
+  - first:
+      213: 8188165477422995924
+    second: Pastel Cream Magic Sprite Sheet_120
+  - first:
+      213: 6575696330736909782
+    second: Pastel Cream Magic Sprite Sheet_121
+  - first:
+      213: -425791153062468697
+    second: Pastel Cream Magic Sprite Sheet_122
+  - first:
+      213: -7752368598532883898
+    second: Pastel Cream Magic Sprite Sheet_123
+  - first:
+      213: -8560138438951281158
+    second: Pastel Cream Magic Sprite Sheet_124
+  - first:
+      213: 2542739632268553456
+    second: Pastel Cream Magic Sprite Sheet_125
+  - first:
+      213: -8452072862379758447
+    second: Pastel Cream Magic Sprite Sheet_126
+  - first:
+      213: 8515854689144948070
+    second: Pastel Cream Magic Sprite Sheet_127
+  - first:
+      213: -1995962190082213909
+    second: Pastel Cream Magic Sprite Sheet_128
+  - first:
+      213: -6248043664761558874
+    second: Pastel Cream Magic Sprite Sheet_129
+  - first:
+      213: 263256786490304330
+    second: Pastel Cream Magic Sprite Sheet_130
+  - first:
+      213: -4726648129407977101
+    second: Pastel Cream Magic Sprite Sheet_131
+  - first:
+      213: 132155806483243991
+    second: Pastel Cream Magic Sprite Sheet_132
+  - first:
+      213: -7834750578701831314
+    second: Pastel Cream Magic Sprite Sheet_133
+  - first:
+      213: 8283154289491466053
+    second: Pastel Cream Magic Sprite Sheet_134
+  - first:
+      213: 797927945668295603
+    second: Pastel Cream Magic Sprite Sheet_135
+  - first:
+      213: 7803285443059392823
+    second: Pastel Cream Magic Sprite Sheet_136
+  - first:
+      213: 4050526521983510019
+    second: Pastel Cream Magic Sprite Sheet_137
+  - first:
+      213: 3210971390960846793
+    second: Pastel Cream Magic Sprite Sheet_138
+  - first:
+      213: 107786691615236968
+    second: Pastel Cream Magic Sprite Sheet_139
+  - first:
+      213: 490220600269043711
+    second: Pastel Cream Magic Sprite Sheet_140
+  - first:
+      213: 611687052629731712
+    second: Pastel Cream Magic Sprite Sheet_141
+  - first:
+      213: 5212930952204652505
+    second: Pastel Cream Magic Sprite Sheet_142
+  - first:
+      213: -44277268716005829
+    second: Pastel Cream Magic Sprite Sheet_143
+  - first:
+      213: -965429299277507267
+    second: Pastel Cream Magic Sprite Sheet_144
+  - first:
+      213: -5420192431418033735
+    second: Pastel Cream Magic Sprite Sheet_145
+  - first:
+      213: -4274447001535764657
+    second: Pastel Cream Magic Sprite Sheet_146
+  - first:
+      213: -5807605318081015060
+    second: Pastel Cream Magic Sprite Sheet_147
+  - first:
+      213: 2205015502835008768
+    second: Pastel Cream Magic Sprite Sheet_148
+  - first:
+      213: -8857211499732815096
+    second: Pastel Cream Magic Sprite Sheet_149
+  - first:
+      213: 1460197063176717615
+    second: Pastel Cream Magic Sprite Sheet_150
+  - first:
+      213: -5018987059361673378
+    second: Pastel Cream Magic Sprite Sheet_151
+  - first:
+      213: 1181987987719070057
+    second: Pastel Cream Magic Sprite Sheet_152
+  - first:
+      213: 1475303442680025498
+    second: Pastel Cream Magic Sprite Sheet_153
+  - first:
+      213: -4033306985763016942
+    second: Pastel Cream Magic Sprite Sheet_154
+  - first:
+      213: -5916587433212260714
+    second: Pastel Cream Magic Sprite Sheet_155
+  - first:
+      213: 7169056297368497927
+    second: Pastel Cream Magic Sprite Sheet_156
+  - first:
+      213: -4976116660074411948
+    second: Pastel Cream Magic Sprite Sheet_157
+  - first:
+      213: -6087273267048835067
+    second: Pastel Cream Magic Sprite Sheet_158
+  - first:
+      213: 6914034999846308963
+    second: Pastel Cream Magic Sprite Sheet_159
+  - first:
+      213: -7668830998456119762
+    second: Pastel Cream Magic Sprite Sheet_160
+  - first:
+      213: -9094095801595108938
+    second: Pastel Cream Magic Sprite Sheet_161
+  - first:
+      213: -8326778872006153733
+    second: Pastel Cream Magic Sprite Sheet_162
+  - first:
+      213: 6570460628759100318
+    second: Pastel Cream Magic Sprite Sheet_163
+  - first:
+      213: 3096682841130959924
+    second: Pastel Cream Magic Sprite Sheet_164
+  - first:
+      213: 3401224582724804632
+    second: Pastel Cream Magic Sprite Sheet_165
+  - first:
+      213: -1876894429983221809
+    second: Pastel Cream Magic Sprite Sheet_166
+  - first:
+      213: -5381746311176323955
+    second: Pastel Cream Magic Sprite Sheet_167
+  - first:
+      213: 2266646273315788928
+    second: Pastel Cream Magic Sprite Sheet_168
+  - first:
+      213: -7133689422809192050
+    second: Pastel Cream Magic Sprite Sheet_169
+  - first:
+      213: -7662469456847861322
+    second: Pastel Cream Magic Sprite Sheet_170
+  - first:
+      213: -3530985092069532596
+    second: Pastel Cream Magic Sprite Sheet_171
+  - first:
+      213: -3755811502856194759
+    second: Pastel Cream Magic Sprite Sheet_172
+  - first:
+      213: 4039951574357155031
+    second: Pastel Cream Magic Sprite Sheet_173
+  - first:
+      213: 6993697746169162319
+    second: Pastel Cream Magic Sprite Sheet_174
+  - first:
+      213: -6960838126505895613
+    second: Pastel Cream Magic Sprite Sheet_175
+  - first:
+      213: 7980241014615717705
+    second: Pastel Cream Magic Sprite Sheet_176
+  - first:
+      213: -6857509656281942666
+    second: Pastel Cream Magic Sprite Sheet_177
+  - first:
+      213: 7048257030094911418
+    second: Pastel Cream Magic Sprite Sheet_178
+  - first:
+      213: -5570595881448720817
+    second: Pastel Cream Magic Sprite Sheet_179
+  - first:
+      213: 5040269831572222406
+    second: Pastel Cream Magic Sprite Sheet_180
+  - first:
+      213: 4052622298942368355
+    second: Pastel Cream Magic Sprite Sheet_181
+  - first:
+      213: 7458418766758473218
+    second: Pastel Cream Magic Sprite Sheet_182
+  - first:
+      213: 4996588299114357143
+    second: Pastel Cream Magic Sprite Sheet_183
+  - first:
+      213: -8982468090628997409
+    second: Pastel Cream Magic Sprite Sheet_184
+  - first:
+      213: -4022215180333746815
+    second: Pastel Cream Magic Sprite Sheet_185
+  - first:
+      213: 4407567680054160138
+    second: Pastel Cream Magic Sprite Sheet_186
+  - first:
+      213: -7847253381010923264
+    second: Pastel Cream Magic Sprite Sheet_187
+  - first:
+      213: -4915636452236408875
+    second: Pastel Cream Magic Sprite Sheet_188
+  - first:
+      213: -5344949636244208027
+    second: Pastel Cream Magic Sprite Sheet_189
+  - first:
+      213: 2991218578333124897
+    second: Pastel Cream Magic Sprite Sheet_190
+  - first:
+      213: -78012389047116432
+    second: Pastel Cream Magic Sprite Sheet_191
+  - first:
+      213: -8327250420418055929
+    second: Pastel Cream Magic Sprite Sheet_192
+  - first:
+      213: 2325299239289817877
+    second: Pastel Cream Magic Sprite Sheet_193
+  - first:
+      213: 2887098601444166285
+    second: Pastel Cream Magic Sprite Sheet_194
+  - first:
+      213: 7404905002533570277
+    second: Pastel Cream Magic Sprite Sheet_195
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 362
+        width: 338
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf34e24e33cf09310800000000000000
+      internalID: 1409903983168734203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 362
+        width: 434
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 78, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9fffca09c45db50800000000000000
+      internalID: 6617279411752270269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 362
+        width: 434
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48fd15f7ba5267660800000000000000
+      internalID: 7383130057626214276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 362
+        width: 434
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5b73fd350759900800000000000000
+      internalID: 690581623400805798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 362
+        width: 434
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c3185a4ca90b800800000000000000
+      internalID: 626170517585476762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 0
+        width: 351
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ddbcae024ee8f570800000000000000
+      internalID: 8500806264143265235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 0
+        width: 434
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eceb5c84c3e7a9b0800000000000000
+      internalID: -5068832422274274080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 0
+        width: 434
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10dc3d27a842dc6e0800000000000000
+      internalID: -1815754897709871871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 0
+        width: 434
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7335e57d330c8924d8c6c9d378ce66e9
+      internalID: 4240983463408286248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 0
+        width: 434
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 78, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6515867f387de6344b94a0ec7c57ebc8
+      internalID: 4395250449039049221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4e6a6b6def0b9ac438cd5395c3e00691
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":2.0},"gridSpriteSize":{"x":434.0,"y":362.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Pastel Cream Magic Sprite Sheet_0: 1409903983168734203
+      Pastel Cream Magic Sprite Sheet_1: 6617279411752270269
+      Pastel Cream Magic Sprite Sheet_2: 7383130057626214276
+      Pastel Cream Magic Sprite Sheet_3: 690581623400805798
+      Pastel Cream Magic Sprite Sheet_4: 626170517585476762
+      Pastel Cream Magic Sprite Sheet_5: 8500806264143265235
+      Pastel Cream Magic Sprite Sheet_6: -5068832422274274080
+      Pastel Cream Magic Sprite Sheet_7: -1815754897709871871
+      Pastel Cream Magic Sprite Sheet_8: 4240983463408286248
+      Pastel Cream Magic Sprite Sheet_9: 4395250449039049221
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

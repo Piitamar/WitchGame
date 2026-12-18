@@ -1,0 +1,873 @@
+fileFormatVersion: 2
+guid: e845d143bb20afb49b4f4af0fa678fa4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -447465191256606817
+    second: Pixel Cake Spin and Impact Sprite Sheet_0
+  - first:
+      213: -3642722567710776435
+    second: Pixel Cake Spin and Impact Sprite Sheet_1
+  - first:
+      213: -5044093326206727911
+    second: Pixel Cake Spin and Impact Sprite Sheet_2
+  - first:
+      213: 57382681162050021
+    second: Pixel Cake Spin and Impact Sprite Sheet_3
+  - first:
+      213: -2457994404655135855
+    second: Pixel Cake Spin and Impact Sprite Sheet_4
+  - first:
+      213: 4418605186600608428
+    second: Pixel Cake Spin and Impact Sprite Sheet_5
+  - first:
+      213: 3483789265073913265
+    second: Pixel Cake Spin and Impact Sprite Sheet_6
+  - first:
+      213: 3287837166390826919
+    second: Pixel Cake Spin and Impact Sprite Sheet_7
+  - first:
+      213: -4733028197713583538
+    second: Pixel Cake Spin and Impact Sprite Sheet_8
+  - first:
+      213: 1979272594502821130
+    second: Pixel Cake Spin and Impact Sprite Sheet_9
+  - first:
+      213: 9148385886116838479
+    second: Pixel Cake Spin and Impact Sprite Sheet_10
+  - first:
+      213: 7364477354449015660
+    second: Pixel Cake Spin and Impact Sprite Sheet_11
+  - first:
+      213: -6228874723976708873
+    second: Pixel Cake Spin and Impact Sprite Sheet_12
+  - first:
+      213: -4550791606903354153
+    second: Pixel Cake Spin and Impact Sprite Sheet_13
+  - first:
+      213: -4781721649718650860
+    second: Pixel Cake Spin and Impact Sprite Sheet_14
+  - first:
+      213: 5639093440180277448
+    second: Pixel Cake Spin and Impact Sprite Sheet_15
+  - first:
+      213: -3848941923543591467
+    second: Pixel Cake Spin and Impact Sprite Sheet_16
+  - first:
+      213: 4124368584049451593
+    second: Pixel Cake Spin and Impact Sprite Sheet_17
+  - first:
+      213: -6281319085536440514
+    second: Pixel Cake Spin and Impact Sprite Sheet_18
+  - first:
+      213: -8783785625058746015
+    second: Pixel Cake Spin and Impact Sprite Sheet_19
+  - first:
+      213: -8370026428451343226
+    second: Pixel Cake Spin and Impact Sprite Sheet_20
+  - first:
+      213: -7465155004209358773
+    second: Pixel Cake Spin and Impact Sprite Sheet_21
+  - first:
+      213: -8963486118912287634
+    second: Pixel Cake Spin and Impact Sprite Sheet_22
+  - first:
+      213: -1470727742066388188
+    second: Pixel Cake Spin and Impact Sprite Sheet_23
+  - first:
+      213: 4937270049263979594
+    second: Pixel Cake Spin and Impact Sprite Sheet_24
+  - first:
+      213: -8242220757428252371
+    second: Pixel Cake Spin and Impact Sprite Sheet_25
+  - first:
+      213: -1885055905416109195
+    second: Pixel Cake Spin and Impact Sprite Sheet_26
+  - first:
+      213: -6732213117310025022
+    second: Pixel Cake Spin and Impact Sprite Sheet_27
+  - first:
+      213: -6650251649148315275
+    second: Pixel Cake Spin and Impact Sprite Sheet_28
+  - first:
+      213: 2568281398287113685
+    second: Pixel Cake Spin and Impact Sprite Sheet_29
+  - first:
+      213: 2657348076347582138
+    second: Pixel Cake Spin and Impact Sprite Sheet_30
+  - first:
+      213: 5840593910609444957
+    second: Pixel Cake Spin and Impact Sprite Sheet_31
+  - first:
+      213: 1248641492239384923
+    second: Pixel Cake Spin and Impact Sprite Sheet_32
+  - first:
+      213: -6172061595013659032
+    second: Pixel Cake Spin and Impact Sprite Sheet_33
+  - first:
+      213: -2349930363210448684
+    second: Pixel Cake Spin and Impact Sprite Sheet_34
+  - first:
+      213: 8661640360789247
+    second: Pixel Cake Spin and Impact Sprite Sheet_35
+  - first:
+      213: 1786045020690783208
+    second: Pixel Cake Spin and Impact Sprite Sheet_36
+  - first:
+      213: 4585916883625167711
+    second: Pixel Cake Spin and Impact Sprite Sheet_37
+  - first:
+      213: -733470847447231634
+    second: Pixel Cake Spin and Impact Sprite Sheet_38
+  - first:
+      213: 6261073143390800064
+    second: Pixel Cake Spin and Impact Sprite Sheet_39
+  - first:
+      213: 2862802503198580822
+    second: Pixel Cake Spin and Impact Sprite Sheet_40
+  - first:
+      213: -8608030673788840444
+    second: Pixel Cake Spin and Impact Sprite Sheet_41
+  - first:
+      213: 2047785996864064839
+    second: Pixel Cake Spin and Impact Sprite Sheet_42
+  - first:
+      213: 2640170381633448405
+    second: Pixel Cake Spin and Impact Sprite Sheet_43
+  - first:
+      213: -7586641183541768942
+    second: Pixel Cake Spin and Impact Sprite Sheet_44
+  - first:
+      213: 1894942304078637018
+    second: Pixel Cake Spin and Impact Sprite Sheet_45
+  - first:
+      213: -1656470421917669166
+    second: Pixel Cake Spin and Impact Sprite Sheet_46
+  - first:
+      213: -2673826535040030123
+    second: Pixel Cake Spin and Impact Sprite Sheet_47
+  - first:
+      213: 1791016212103226948
+    second: Pixel Cake Spin and Impact Sprite Sheet_48
+  - first:
+      213: -4226420311576611497
+    second: Pixel Cake Spin and Impact Sprite Sheet_49
+  - first:
+      213: -7171657563792544432
+    second: Pixel Cake Spin and Impact Sprite Sheet_50
+  - first:
+      213: 2676930364184741968
+    second: Pixel Cake Spin and Impact Sprite Sheet_51
+  - first:
+      213: 6355980325432160184
+    second: Pixel Cake Spin and Impact Sprite Sheet_52
+  - first:
+      213: -2032660683289953766
+    second: Pixel Cake Spin and Impact Sprite Sheet_53
+  - first:
+      213: 6697296842028165562
+    second: Pixel Cake Spin and Impact Sprite Sheet_54
+  - first:
+      213: 4234579425031105792
+    second: Pixel Cake Spin and Impact Sprite Sheet_55
+  - first:
+      213: -1903375304036554341
+    second: Pixel Cake Spin and Impact Sprite Sheet_56
+  - first:
+      213: 1393223401731806417
+    second: Pixel Cake Spin and Impact Sprite Sheet_57
+  - first:
+      213: -8932214643121113528
+    second: Pixel Cake Spin and Impact Sprite Sheet_58
+  - first:
+      213: -3365126811329969745
+    second: Pixel Cake Spin and Impact Sprite Sheet_59
+  - first:
+      213: -7962495557536691423
+    second: Pixel Cake Spin and Impact Sprite Sheet_60
+  - first:
+      213: 4053197175144977754
+    second: Pixel Cake Spin and Impact Sprite Sheet_61
+  - first:
+      213: -7139324794963219852
+    second: Pixel Cake Spin and Impact Sprite Sheet_62
+  - first:
+      213: -7685382999655859879
+    second: Pixel Cake Spin and Impact Sprite Sheet_63
+  - first:
+      213: 2522204133679549101
+    second: Pixel Cake Spin and Impact Sprite Sheet_64
+  - first:
+      213: -2624622299791219491
+    second: Pixel Cake Spin and Impact Sprite Sheet_65
+  - first:
+      213: -7047857370534074565
+    second: Pixel Cake Spin and Impact Sprite Sheet_66
+  - first:
+      213: -1891143680572529613
+    second: Pixel Cake Spin and Impact Sprite Sheet_67
+  - first:
+      213: 5057642188669503885
+    second: Pixel Cake Spin and Impact Sprite Sheet_68
+  - first:
+      213: -6842175381758313021
+    second: Pixel Cake Spin and Impact Sprite Sheet_69
+  - first:
+      213: 6878035308728004207
+    second: Pixel Cake Spin and Impact Sprite Sheet_70
+  - first:
+      213: 9034163990496425423
+    second: Pixel Cake Spin and Impact Sprite Sheet_71
+  - first:
+      213: 4595531956072027658
+    second: Pixel Cake Spin and Impact Sprite Sheet_72
+  - first:
+      213: -6924161844447033461
+    second: Pixel Cake Spin and Impact Sprite Sheet_73
+  - first:
+      213: -4347885257984924851
+    second: Pixel Cake Spin and Impact Sprite Sheet_74
+  - first:
+      213: -7971872344466131875
+    second: Pixel Cake Spin and Impact Sprite Sheet_75
+  - first:
+      213: -4681213279957566263
+    second: Pixel Cake Spin and Impact Sprite Sheet_76
+  - first:
+      213: 9125451548304458942
+    second: Pixel Cake Spin and Impact Sprite Sheet_77
+  - first:
+      213: 6743193480668657038
+    second: Pixel Cake Spin and Impact Sprite Sheet_78
+  - first:
+      213: -8056238104520820282
+    second: Pixel Cake Spin and Impact Sprite Sheet_79
+  - first:
+      213: -4111510939350363135
+    second: Pixel Cake Spin and Impact Sprite Sheet_80
+  - first:
+      213: -1201591678905200970
+    second: Pixel Cake Spin and Impact Sprite Sheet_81
+  - first:
+      213: 2380725930830450843
+    second: Pixel Cake Spin and Impact Sprite Sheet_82
+  - first:
+      213: -3706171686358802827
+    second: Pixel Cake Spin and Impact Sprite Sheet_83
+  - first:
+      213: -7969155396119592198
+    second: Pixel Cake Spin and Impact Sprite Sheet_84
+  - first:
+      213: -5154237048902918735
+    second: Pixel Cake Spin and Impact Sprite Sheet_85
+  - first:
+      213: -168807455042112165
+    second: Pixel Cake Spin and Impact Sprite Sheet_86
+  - first:
+      213: -8977274657765571334
+    second: Pixel Cake Spin and Impact Sprite Sheet_87
+  - first:
+      213: 2504102044919339286
+    second: Pixel Cake Spin and Impact Sprite Sheet_88
+  - first:
+      213: 742999246980432751
+    second: Pixel Cake Spin and Impact Sprite Sheet_89
+  - first:
+      213: 2662775036024135633
+    second: Pixel Cake Spin and Impact Sprite Sheet_90
+  - first:
+      213: -7562106486737323899
+    second: Pixel Cake Spin and Impact Sprite Sheet_91
+  - first:
+      213: -8530522398496802461
+    second: Pixel Cake Spin and Impact Sprite Sheet_92
+  - first:
+      213: 372614045815256786
+    second: Pixel Cake Spin and Impact Sprite Sheet_93
+  - first:
+      213: 9026451615414686246
+    second: Pixel Cake Spin and Impact Sprite Sheet_94
+  - first:
+      213: 5882013554696598574
+    second: Pixel Cake Spin and Impact Sprite Sheet_95
+  - first:
+      213: -7701002999543548753
+    second: Pixel Cake Spin and Impact Sprite Sheet_96
+  - first:
+      213: 5691920297493731601
+    second: Pixel Cake Spin and Impact Sprite Sheet_97
+  - first:
+      213: -6935219166650187665
+    second: Pixel Cake Spin and Impact Sprite Sheet_98
+  - first:
+      213: 6456182372712965654
+    second: Pixel Cake Spin and Impact Sprite Sheet_99
+  - first:
+      213: 8648783061321854822
+    second: Pixel Cake Spin and Impact Sprite Sheet_100
+  - first:
+      213: 2819774009565102234
+    second: Pixel Cake Spin and Impact Sprite Sheet_101
+  - first:
+      213: 4886884912390470932
+    second: Pixel Cake Spin and Impact Sprite Sheet_102
+  - first:
+      213: 4999995018418591183
+    second: Pixel Cake Spin and Impact Sprite Sheet_103
+  - first:
+      213: 8395790092991215589
+    second: Pixel Cake Spin and Impact Sprite Sheet_104
+  - first:
+      213: -3278441397003201261
+    second: Pixel Cake Spin and Impact Sprite Sheet_105
+  - first:
+      213: 2458559319815515508
+    second: Pixel Cake Spin and Impact Sprite Sheet_106
+  - first:
+      213: -7993023237172269932
+    second: Pixel Cake Spin and Impact Sprite Sheet_107
+  - first:
+      213: -1451443777242474854
+    second: Pixel Cake Spin and Impact Sprite Sheet_108
+  - first:
+      213: 1474827699555728346
+    second: Pixel Cake Spin and Impact Sprite Sheet_109
+  - first:
+      213: -2909428774180698456
+    second: Pixel Cake Spin and Impact Sprite Sheet_110
+  - first:
+      213: 8282594584915853525
+    second: Pixel Cake Spin and Impact Sprite Sheet_111
+  - first:
+      213: -9115155193968327239
+    second: Pixel Cake Spin and Impact Sprite Sheet_112
+  - first:
+      213: 2286265963531436113
+    second: Pixel Cake Spin and Impact Sprite Sheet_113
+  - first:
+      213: 8664444391403640523
+    second: Pixel Cake Spin and Impact Sprite Sheet_114
+  - first:
+      213: -103262184586657407
+    second: Pixel Cake Spin and Impact Sprite Sheet_115
+  - first:
+      213: -8904562386025997855
+    second: Pixel Cake Spin and Impact Sprite Sheet_116
+  - first:
+      213: -2627246873184281624
+    second: Pixel Cake Spin and Impact Sprite Sheet_117
+  - first:
+      213: -5824648641105030495
+    second: Pixel Cake Spin and Impact Sprite Sheet_118
+  - first:
+      213: 4357134661299368885
+    second: Pixel Cake Spin and Impact Sprite Sheet_119
+  - first:
+      213: -1583310913002623744
+    second: Pixel Cake Spin and Impact Sprite Sheet_120
+  - first:
+      213: 8214788464038579044
+    second: Pixel Cake Spin and Impact Sprite Sheet_121
+  - first:
+      213: -4646911989916698160
+    second: Pixel Cake Spin and Impact Sprite Sheet_122
+  - first:
+      213: 7515371891284915648
+    second: Pixel Cake Spin and Impact Sprite Sheet_123
+  - first:
+      213: 8652289883362925927
+    second: Pixel Cake Spin and Impact Sprite Sheet_124
+  - first:
+      213: -9183073978205538869
+    second: Pixel Cake Spin and Impact Sprite Sheet_125
+  - first:
+      213: -429473413038392987
+    second: Pixel Cake Spin and Impact Sprite Sheet_126
+  - first:
+      213: -6883989113937639836
+    second: Pixel Cake Spin and Impact Sprite Sheet_127
+  - first:
+      213: 1225511776231419449
+    second: Pixel Cake Spin and Impact Sprite Sheet_128
+  - first:
+      213: -4959450857831130542
+    second: Pixel Cake Spin and Impact Sprite Sheet_129
+  - first:
+      213: -6959234856195896513
+    second: Pixel Cake Spin and Impact Sprite Sheet_130
+  - first:
+      213: 6971034145525494429
+    second: Pixel Cake Spin and Impact Sprite Sheet_131
+  - first:
+      213: -2877160852918816476
+    second: Pixel Cake Spin and Impact Sprite Sheet_132
+  - first:
+      213: -5393913668205786590
+    second: Pixel Cake Spin and Impact Sprite Sheet_133
+  - first:
+      213: 7153047841035175762
+    second: Pixel Cake Spin and Impact Sprite Sheet_134
+  - first:
+      213: 4900185190184538844
+    second: Pixel Cake Spin and Impact Sprite Sheet_135
+  - first:
+      213: -7460892233642361083
+    second: Pixel Cake Spin and Impact Sprite Sheet_136
+  - first:
+      213: -5498566814804282274
+    second: Pixel Cake Spin and Impact Sprite Sheet_137
+  - first:
+      213: 4367892008232226906
+    second: Pixel Cake Spin and Impact Sprite Sheet_138
+  - first:
+      213: -6582471304524553465
+    second: Pixel Cake Spin and Impact Sprite Sheet_139
+  - first:
+      213: -297968568578238091
+    second: Pixel Cake Spin and Impact Sprite Sheet_140
+  - first:
+      213: 6774334577152017119
+    second: Pixel Cake Spin and Impact Sprite Sheet_141
+  - first:
+      213: -1664397823359357043
+    second: Pixel Cake Spin and Impact Sprite Sheet_142
+  - first:
+      213: -6528454199229771599
+    second: Pixel Cake Spin and Impact Sprite Sheet_143
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Cake Spin and Impact Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 362
+        width: 310
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 44, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f973cc187c84ac9f0800000000000000
+      internalID: -447465191256606817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Cake Spin and Impact Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 362
+        width: 310
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 29, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83ec48ef13727dc0800000000000000
+      internalID: -3642722567710776435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Cake Spin and Impact Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 362
+        width: 310
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 97, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 919878538d7cff9b0800000000000000
+      internalID: -5044093326206727911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Cake Spin and Impact Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 362
+        width: 310
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 48, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e96ce69e3ddbc000800000000000000
+      internalID: 57382681162050021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Cake Spin and Impact Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 362
+        width: 253
+        height: 362
+      alignment: 9
+      pivot: {x: 0.46355376, y: 0.5624221}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19302aaac1373edd0800000000000000
+      internalID: -2457994404655135855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Cake Spin and Impact Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 362
+        width: 310
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 40, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca22706a10a025d30800000000000000
+      internalID: 4418605186600608428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Cake Spin and Impact Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 362
+        width: 310
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 52, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bdbc01f0e7e85030800000000000000
+      internalID: 3483789265073913265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Cake Spin and Impact Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 310
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a75d0eab7eb0ad20800000000000000
+      internalID: 3287837166390826919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Cake Spin and Impact Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 0
+        width: 342
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42ef5b4ee7e05eb0800000000000000
+      internalID: -4733028197713583538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Cake Spin and Impact Sprite Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 0
+        width: 335
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 28, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05a10520f9c77b10800000000000000
+      internalID: 1979272594502821130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Cake Spin and Impact Sprite Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 0
+        width: 313
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4cf0324e7895fe70800000000000000
+      internalID: 9148385886116838479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Cake Spin and Impact Sprite Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 0
+        width: 313
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c63975c9221e33660800000000000000
+      internalID: 7364477354449015660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Cake Spin and Impact Sprite Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1602
+        y: 0
+        width: 328
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc75f6c0779e89a0800000000000000
+      internalID: -6228874723976708873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Cake Spin and Impact Sprite Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1862
+        y: 362
+        width: 310
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 17, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc42b7052758d0c0800000000000000
+      internalID: -4550791606903354153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9e406863ee7e5704f9abfc6d0040f29b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":7.0,"y":2.0},"gridSpriteSize":{"x":310.0,"y":362.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Pixel Cake Spin and Impact Sprite Sheet_0: -447465191256606817
+      Pixel Cake Spin and Impact Sprite Sheet_1: -3642722567710776435
+      Pixel Cake Spin and Impact Sprite Sheet_10: 9148385886116838479
+      Pixel Cake Spin and Impact Sprite Sheet_11: 7364477354449015660
+      Pixel Cake Spin and Impact Sprite Sheet_12: -6228874723976708873
+      Pixel Cake Spin and Impact Sprite Sheet_13: -4550791606903354153
+      Pixel Cake Spin and Impact Sprite Sheet_2: -5044093326206727911
+      Pixel Cake Spin and Impact Sprite Sheet_3: 57382681162050021
+      Pixel Cake Spin and Impact Sprite Sheet_4: -2457994404655135855
+      Pixel Cake Spin and Impact Sprite Sheet_5: 4418605186600608428
+      Pixel Cake Spin and Impact Sprite Sheet_6: 3483789265073913265
+      Pixel Cake Spin and Impact Sprite Sheet_7: 3287837166390826919
+      Pixel Cake Spin and Impact Sprite Sheet_8: -4733028197713583538
+      Pixel Cake Spin and Impact Sprite Sheet_9: 1979272594502821130
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

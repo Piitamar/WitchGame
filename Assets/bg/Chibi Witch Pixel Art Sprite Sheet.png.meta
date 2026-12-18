@@ -1,0 +1,351 @@
+fileFormatVersion: 2
+guid: bdf6388962d5712459d1e75c64e86fa1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6461042001964015989
+    second: Chibi Witch Pixel Art Sprite Sheet_0
+  - first:
+      213: -5314783490662654718
+    second: Chibi Witch Pixel Art Sprite Sheet_1
+  - first:
+      213: -4018708565535656212
+    second: Chibi Witch Pixel Art Sprite Sheet_2
+  - first:
+      213: -7695838713433967243
+    second: Chibi Witch Pixel Art Sprite Sheet_3
+  - first:
+      213: -5109047933933735542
+    second: Chibi Witch Pixel Art Sprite Sheet_4
+  - first:
+      213: -6647953914588924063
+    second: Chibi Witch Pixel Art Sprite Sheet_5
+  - first:
+      213: 8857587714060580949
+    second: Chibi Witch Pixel Art Sprite Sheet_6
+  - first:
+      213: -3052138678102397444
+    second: Chibi Witch Pixel Art Sprite Sheet_7
+  - first:
+      213: 1691434982992192256
+    second: Chibi Witch Pixel Art Sprite Sheet_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Chibi Witch Pixel Art Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 452
+        height: 646
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e5e020884c556a0800000000000000
+      internalID: -6461042001964015989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Witch Pixel Art Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 638
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d11fcf2981e36b0800000000000000
+      internalID: -5314783490662654718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Witch Pixel Art Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 636
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce67d670addaa38c0800000000000000
+      internalID: -4018708565535656212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Witch Pixel Art Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 622
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575b115e673e23590800000000000000
+      internalID: -7695838713433967243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Witch Pixel Art Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 604
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81bf6519f30919b0800000000000000
+      internalID: -5109047933933735542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Witch Pixel Art Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 618
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16772c51329bdb3a0800000000000000
+      internalID: -6647953914588924063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Witch Pixel Art Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 620
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558f17fa8197cea70800000000000000
+      internalID: 8857587714060580949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Witch Pixel Art Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 192
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfde97e0b00a4a5d0800000000000000
+      internalID: -3052138678102397444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Witch Pixel Art Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 31
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0032be9c72f297710800000000000000
+      internalID: 1691434982992192256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Chibi Witch Pixel Art Sprite Sheet_0: -6461042001964015989
+      Chibi Witch Pixel Art Sprite Sheet_1: -5314783490662654718
+      Chibi Witch Pixel Art Sprite Sheet_2: -4018708565535656212
+      Chibi Witch Pixel Art Sprite Sheet_3: -7695838713433967243
+      Chibi Witch Pixel Art Sprite Sheet_4: -5109047933933735542
+      Chibi Witch Pixel Art Sprite Sheet_5: -6647953914588924063
+      Chibi Witch Pixel Art Sprite Sheet_6: 8857587714060580949
+      Chibi Witch Pixel Art Sprite Sheet_7: -3052138678102397444
+      Chibi Witch Pixel Art Sprite Sheet_8: 1691434982992192256
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

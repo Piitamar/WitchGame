@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: 461317eb980ccb5499d6bf7f73f1a807
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -94953912397753554
+    second: Pastel Cream Magic Sprite Sheet2_0
+  - first:
+      213: -3367143571335029983
+    second: Pastel Cream Magic Sprite Sheet2_1
+  - first:
+      213: -4312957126015740784
+    second: Pastel Cream Magic Sprite Sheet2_2
+  - first:
+      213: 2452522753571480705
+    second: Pastel Cream Magic Sprite Sheet2_3
+  - first:
+      213: 877435519708660131
+    second: Pastel Cream Magic Sprite Sheet2_4
+  - first:
+      213: 4387298645027054066
+    second: Pastel Cream Magic Sprite Sheet2_5
+  - first:
+      213: 4359841017302886266
+    second: Pastel Cream Magic Sprite Sheet2_6
+  - first:
+      213: 6021954575264533908
+    second: Pastel Cream Magic Sprite Sheet2_7
+  - first:
+      213: 2463776069253969476
+    second: Pastel Cream Magic Sprite Sheet2_8
+  - first:
+      213: 8437453897308284738
+    second: Pastel Cream Magic Sprite Sheet2_9
+  - first:
+      213: 6398695965507516663
+    second: Pastel Cream Magic Sprite Sheet2_10
+  - first:
+      213: 7812668813520494750
+    second: Pastel Cream Magic Sprite Sheet2_11
+  - first:
+      213: -5653933640047011822
+    second: Pastel Cream Magic Sprite Sheet2_12
+  - first:
+      213: 7805558346452780320
+    second: Pastel Cream Magic Sprite Sheet2_13
+  - first:
+      213: -6775858942346140459
+    second: Pastel Cream Magic Sprite Sheet2_14
+  - first:
+      213: 1902241507421087557
+    second: Pastel Cream Magic Sprite Sheet2_15
+  - first:
+      213: -6727666362704658845
+    second: Pastel Cream Magic Sprite Sheet2_16
+  - first:
+      213: 6213780595864000665
+    second: Pastel Cream Magic Sprite Sheet2_17
+  - first:
+      213: -6523724441336994307
+    second: Pastel Cream Magic Sprite Sheet2_18
+  - first:
+      213: -5848013760663361048
+    second: Pastel Cream Magic Sprite Sheet2_19
+  - first:
+      213: -4792125647512039723
+    second: Pastel Cream Magic Sprite Sheet2_20
+  - first:
+      213: 7582259352021397562
+    second: Pastel Cream Magic Sprite Sheet2_21
+  - first:
+      213: 1885045717854150592
+    second: Pastel Cream Magic Sprite Sheet2_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 281
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e239f757be7aeaef0800000000000000
+      internalID: -94953912397753554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 270
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bd5d203c08541d0800000000000000
+      internalID: -3367143571335029983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_2
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 270
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094975c485c4524c0800000000000000
+      internalID: -4312957126015740784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_3
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 264
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184e03a437c190220800000000000000
+      internalID: 2452522753571480705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_4
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 277
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a18b81d4f64d2c00800000000000000
+      internalID: 877435519708660131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_5
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 267
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f1e36c6fd0d2ec30800000000000000
+      internalID: 4387298645027054066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_6
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 272
+        width: 43
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7724894e44418c30800000000000000
+      internalID: 4359841017302886266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_7
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 217
+        width: 53
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d4e20d7c7429350800000000000000
+      internalID: 6021954575264533908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_8
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 255
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446bdf50847113220800000000000000
+      internalID: 2463776069253969476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_9
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 260
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247abc5bd9bd71570800000000000000
+      internalID: 8437453897308284738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_10
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 243
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8fcc1341cbcc850800000000000000
+      internalID: 6398695965507516663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_11
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 233
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9069a184ec2c6c60800000000000000
+      internalID: 7812668813520494750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_12
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 185
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218dd596f413981b0800000000000000
+      internalID: -5653933640047011822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_13
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 199
+        width: 12
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02547e1e5f9e25c60800000000000000
+      internalID: 7805558346452780320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_14
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 159
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4ed45213057f1a0800000000000000
+      internalID: -6775858942346140459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 24
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54766de829e166a10800000000000000
+      internalID: 1902241507421087557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_16
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 14
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ef4ab761782a2a0800000000000000
+      internalID: -6727666362704658845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_17
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 10
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99850b8a788cb3650800000000000000
+      internalID: 6213780595864000665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_18
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 12
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5239d4f231775a0800000000000000
+      internalID: -6523724441336994307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_19
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 36
+        width: 22
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e96012087ea7dea0800000000000000
+      internalID: -5848013760663361048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_20
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 28
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de81050d13fe7db0800000000000000
+      internalID: -4792125647512039723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_21
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 16
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a307e1845b8993960800000000000000
+      internalID: 7582259352021397562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Cream Magic Sprite Sheet2_22
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 0
+        width: 29
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf511ec717092a10800000000000000
+      internalID: 1885045717854150592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pastel Cream Magic Sprite Sheet2_0: -94953912397753554
+      Pastel Cream Magic Sprite Sheet2_1: -3367143571335029983
+      Pastel Cream Magic Sprite Sheet2_10: 6398695965507516663
+      Pastel Cream Magic Sprite Sheet2_11: 7812668813520494750
+      Pastel Cream Magic Sprite Sheet2_12: -5653933640047011822
+      Pastel Cream Magic Sprite Sheet2_13: 7805558346452780320
+      Pastel Cream Magic Sprite Sheet2_14: -6775858942346140459
+      Pastel Cream Magic Sprite Sheet2_15: 1902241507421087557
+      Pastel Cream Magic Sprite Sheet2_16: -6727666362704658845
+      Pastel Cream Magic Sprite Sheet2_17: 6213780595864000665
+      Pastel Cream Magic Sprite Sheet2_18: -6523724441336994307
+      Pastel Cream Magic Sprite Sheet2_19: -5848013760663361048
+      Pastel Cream Magic Sprite Sheet2_2: -4312957126015740784
+      Pastel Cream Magic Sprite Sheet2_20: -4792125647512039723
+      Pastel Cream Magic Sprite Sheet2_21: 7582259352021397562
+      Pastel Cream Magic Sprite Sheet2_22: 1885045717854150592
+      Pastel Cream Magic Sprite Sheet2_3: 2452522753571480705
+      Pastel Cream Magic Sprite Sheet2_4: 877435519708660131
+      Pastel Cream Magic Sprite Sheet2_5: 4387298645027054066
+      Pastel Cream Magic Sprite Sheet2_6: 4359841017302886266
+      Pastel Cream Magic Sprite Sheet2_7: 6021954575264533908
+      Pastel Cream Magic Sprite Sheet2_8: 2463776069253969476
+      Pastel Cream Magic Sprite Sheet2_9: 8437453897308284738
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
