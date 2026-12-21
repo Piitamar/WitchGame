@@ -1,7 +1,6 @@
 using UnityEngine;
 using System.Collections;
 
-
 public class MonsterFoodAttack : MonoBehaviour
 {
     [Header("References")]

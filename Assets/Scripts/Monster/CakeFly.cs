@@ -2,7 +2,7 @@
 using UnityEngine;
 
 [RequireComponent(typeof(Rigidbody2D))]
-public class CakeProjectile : MonoBehaviour
+public class CakeFly : MonoBehaviour
 {
     public float speed = 100f;
     public float lifeTime = 5f;
