@@ -4,9 +4,9 @@ using UnityEngine.UI;
 
 public class InventoryUI : MonoBehaviour
 {
-    public InventoryList list;
-    public Transform slotsParent;
-    public GameObject panel;
+    [SerializeField] private InventoryList list;
+    [SerializeField] private Transform slotsParent;
+    [SerializeField] private GameObject panel;
 
     void Start() => panel.SetActive(false);
 

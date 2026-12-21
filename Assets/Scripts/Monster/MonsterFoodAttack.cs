@@ -4,13 +4,13 @@ using System.Collections;
 public class MonsterFoodAttack : MonoBehaviour
 {
     [Header("References")]
-    public GameObject cakePrefab;
-    public Transform player;
-    public Transform throwPoint;
+    [SerializeField] private GameObject cakePrefab;
+    [SerializeField] private Transform player;
+    [SerializeField] private Transform throwPoint;
 
     [Header("Throw Settings")]
-    public float minDelay = 2f;
-    public float maxDelay = 5f;
+    [SerializeField] private float minDelay = 2f;
+    [SerializeField] private float maxDelay = 5f;
 
     void Start()
     {

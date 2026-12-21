@@ -5,7 +5,7 @@ public class Health : MonoBehaviour
 {
     public float HPfull = 200f;
     public float HPcurrent = 200f;
-    public bool isDead => HPcurrent <= 0;
+    private bool isDead => HPcurrent <= 0;
     public event Action DeathEvent;
 
     public void TakeDamage(float damage)

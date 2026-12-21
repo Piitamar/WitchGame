@@ -3,19 +3,22 @@ using UnityEngine;
 
 public class LootDrop : MonoBehaviour
 {
-    public GameObject lootPrefab1;
-    public GameObject lootPrefab2;
-    public GameObject dropPosition;
-    public int dropQuantity1 = 2;
-    public int dropQuantity2 = 1;
+    // Loot drop settings
+    [SerializeField] private GameObject lootPrefab1;
+    [SerializeField] private GameObject lootPrefab2;
+    [SerializeField] private GameObject dropPosition;
 
-    public float horizontalForce = 2f;
-    public float upwardForce = 5f;
+    [SerializeField] private int dropQuantity1 = 2;
+    [SerializeField] private int dropQuantity2 = 1;
+
+    [SerializeField] private float horizontalForce = 2f;
+    [SerializeField] private float upwardForce = 5f;
 
     // Event handlers for loot drop events
     private Action dropLoot1Handler;
     private Action dropLoot2Handler;
 
+    // Reference to the Health component
     [SerializeField] private Health health;
 
     private void OnEnable()

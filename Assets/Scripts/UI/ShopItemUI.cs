@@ -4,6 +4,7 @@ using UnityEngine.UI;
 
 public class ShopItemUI : MonoBehaviour
 {
+    // UI references
     [SerializeField] private Image itemIcon;
     [SerializeField] private TextMeshProUGUI itemName;
     [SerializeField] private TextMeshProUGUI itemPrice;

@@ -1,6 +1,4 @@
-
 using UnityEngine;
-using System.Collections;
 
 public class CakeMonster : MonoBehaviour
 {
@@ -27,7 +25,6 @@ public class CakeMonster : MonoBehaviour
     {
         Debug.Log("Enemy died!");
         Destroy(gameObject);
-        // play vfx, sound, etc
-        // event for UI: game win
+        
     }
 }

@@ -4,9 +4,9 @@ using UnityEngine.UI;
 
 public class nextButtonUI : MonoBehaviour
 {
-    public GameObject nextButton;
-    private TMP_Text label;
+    [SerializeField] private GameObject nextButton;
     [SerializeField] private WinloseLabelUI winloseLabelUI;
+    private TMP_Text label;
 
     private void Awake()
     {

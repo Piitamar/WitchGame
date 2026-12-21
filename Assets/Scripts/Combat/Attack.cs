@@ -3,10 +3,10 @@ using UnityEngine;
 public class Attack : MonoBehaviour
 {
     [Header("References")]
-    public GameObject cakePrefab;
-    public Transform target;
-    public Transform throwPoint;
-    [SerializeField]private PlayerController playerController;
+    [SerializeField] private GameObject cakePrefab;
+    [SerializeField] private Transform target;
+    [SerializeField] private Transform throwPoint;
+    [SerializeField] private PlayerController playerController;
 
     private void OnEnable()
     {

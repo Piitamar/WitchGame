@@ -4,14 +4,16 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody2D))]
 public class CakeFly : MonoBehaviour
 {
-    public float speed = 100f;
-    public float lifeTime = 5f;
-    public float damage = 10f;
+    // Movement settings
+    [SerializeField] private float speed = 100f;
+    [SerializeField] private float lifeTime = 5f;
+    [SerializeField] private float damage = 10f;
 
+    // References
     private Vector2 direction;
     private Rigidbody2D rb;
 
-    [Header("Target Settings")]
+    // Target settings
     [SerializeField] private string targetTag = "monster";
 
     private void Awake()

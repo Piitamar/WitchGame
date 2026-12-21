@@ -4,29 +4,29 @@ using UnityEngine.InputSystem;
 
 public class PlayerController : MonoBehaviour
 {
+    //movement
     [SerializeField] private float moveSpeed = 5f;
     [SerializeField] private PolygonCollider2D walkableArea;
+    private Vector2 moveInput;
+    private Vector2 basePosition;
 
-    [Header("Jump (2.5D / Top-down)")]
+    //jump
     [SerializeField] private float jumpHeight = 1.2f;
     [SerializeField] private float jumpDuration = 0.4f;
-
-    private Rigidbody2D rb;
-    private Animator animator;
-    private SpriteRenderer sr;
-
-    private Vector2 moveInput;
-    private Vector2 basePosition; // Vị trí chân thực tế trên walkableArea
-
     private bool isJumping = false;
     private float jumpTimer = 0f;
     private float currentJumpOffset = 0f;
 
-    [Header("Death")]
+    // References
+    private Rigidbody2D rb;
+    private Animator animator;
+    private SpriteRenderer sr;
+
+    //death
     [SerializeField] private Health health;
 
-    [Header("Attack Settings")]
-    public float attackCooldown = 1f;
+    //attack settings
+    [SerializeField] private float attackCooldown = 1f;
     private float nextAttackTime = 0f;
     public event Action OnAttack;    
 
@@ -44,8 +44,6 @@ public class PlayerController : MonoBehaviour
     {
         Debug.Log("Player died!");
         Destroy(gameObject);
-        // play vfx, sound, etc
-        // event for UI: game over
     }
 
     private void Awake()

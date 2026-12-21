@@ -3,8 +3,8 @@ using UnityEngine;
 
 public class FollowPlayer : MonoBehaviour
 {
-    public Transform witch;
-    public float offsetX = 0f;
+    [SerializeField] private Transform witch;
+    [SerializeField] private float offsetX = 0f;
 
     void LateUpdate()
     {

@@ -7,9 +7,10 @@ using System;
 
 public class WinloseLabelUI : MonoBehaviour
 {
-    public GameObject winloseUIlabel;
-    public Health playerHealth;
-    public Health cakeMonsterHealth;
+    // UI references
+    [SerializeField] private GameObject winloseUIlabel;
+    [SerializeField] private Health playerHealth;
+    [SerializeField] private Health cakeMonsterHealth;
     private TMP_Text label;
     public event Action GameOverEvent;
 
