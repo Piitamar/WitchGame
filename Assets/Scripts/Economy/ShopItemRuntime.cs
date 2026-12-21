@@ -1,7 +1,7 @@
 [System.Serializable]
 public class ShopItemRuntime
 {
-    public Inventory shopItem;
+    public ItemData shopItem;
     public int quantity;
     public int price;
 

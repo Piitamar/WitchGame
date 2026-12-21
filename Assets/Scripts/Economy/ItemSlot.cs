@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class ItemSlot : MonoBehaviour
 {
-    public Inventory item;
+    public ItemData item;
     public int quantity = 1;
 }
 

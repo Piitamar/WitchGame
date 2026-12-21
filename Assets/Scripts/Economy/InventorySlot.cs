@@ -1,7 +1,7 @@
 [System.Serializable]
 public class InventorySlot
 {
-    public Inventory item;
+    public ItemData item;
     public int quantity;
 
 }

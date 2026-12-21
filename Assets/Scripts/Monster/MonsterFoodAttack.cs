@@ -44,6 +44,6 @@ public class MonsterFoodAttack : MonoBehaviour
             direction.Normalize();
         }
 
-        cake.GetComponent<CakeProjectile>().Launch(direction);
+        cake.GetComponent<CakeFly>().Launch(direction);
     }
 }

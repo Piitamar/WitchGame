@@ -29,6 +29,6 @@ public class Attack : MonoBehaviour
 
         Vector2 direction = (target.position - throwPoint.position).normalized;
 
-        cake.GetComponent<CakeProjectile>().Launch(direction);
+        cake.GetComponent<CakeFly>().Launch(direction);
     }
 }
