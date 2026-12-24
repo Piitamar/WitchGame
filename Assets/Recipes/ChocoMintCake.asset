@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1835bb4f3323a1d409645b352d89da83, type: 3}
+  m_Name: ChocoMintCake
+  m_EditorClassIdentifier: Assembly-CSharp::Recipe
+  recipeName: Chocomint Cake
+  icon: {fileID: 21300000, guid: dde672fe24591b94987c0c317b5b24bd, type: 3}
+  ingredients:
+  - item: {fileID: 11400000, guid: e21c0e32c0802de4487406def6959b38, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: c47e7a05cadeef5438923d68808fddae, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: 7a93e4340aaa66b4886f4a612ef97899, type: 2}
+    amount: 2

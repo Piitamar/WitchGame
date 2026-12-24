@@ -8,7 +8,7 @@ public class SceneTransition : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            SceneManager.LoadScene("fight");
+            SceneManager.LoadScene("cakeFight");
         }
     }
 }

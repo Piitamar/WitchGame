@@ -1,0 +1,374 @@
+fileFormatVersion: 2
+guid: dd201811b5e4dcf459515882061c839c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8893776925893592900
+    second: chocoAnim_0
+  - first:
+      213: -4915062830252945267
+    second: chocoAnim_1
+  - first:
+      213: 7720431035698740485
+    second: chocoAnim_2
+  - first:
+      213: 1831889717856910378
+    second: chocoAnim_3
+  - first:
+      213: -6086892307609207986
+    second: chocoAnim_4
+  - first:
+      213: -5380378564308611924
+    second: chocoAnim_5
+  - first:
+      213: -6371717732452463786
+    second: chocoAnim_6
+  - first:
+      213: 7667700004897229836
+    second: chocoAnim_7
+  - first:
+      213: 9014785690978170334
+    second: chocoAnim_8
+  - first:
+      213: 2513630488087581582
+    second: chocoAnim_9
+  - first:
+      213: 789757938948370447
+    second: chocoAnim_10
+  - first:
+      213: 7815037106398613942
+    second: chocoAnim_11
+  - first:
+      213: -3275090867334541996
+    second: chocoAnim_12
+  - first:
+      213: 5125821930818912549
+    second: chocoAnim_13
+  - first:
+      213: 5623710278676382276
+    second: chocoAnim_14
+  - first:
+      213: 3058356354817519276
+    second: chocoAnim_15
+  - first:
+      213: 1766358565733614838
+    second: chocoAnim_16
+  - first:
+      213: 312201790404877232
+    second: chocoAnim_17
+  - first:
+      213: -5204852688735759316
+    second: chocoAnim_18
+  - first:
+      213: -2149868424293370710
+    second: chocoAnim_19
+  - first:
+      213: -120431038723346326
+    second: chocoAnim_20
+  - first:
+      213: 1531182633748059316
+    second: chocoAnim_21
+  - first:
+      213: -5724992397373150184
+    second: chocoAnim_22
+  - first:
+      213: 1463044616191614186
+    second: chocoAnim_23
+  - first:
+      213: -1054286527275608262
+    second: chocoAnim_24
+  - first:
+      213: 3691085096071360056
+    second: chocoAnim_25
+  - first:
+      213: -6511683803118398921
+    second: chocoAnim_26
+  - first:
+      213: -2986746592933957772
+    second: chocoAnim_27
+  - first:
+      213: -7294186580790657294
+    second: chocoAnim_28
+  - first:
+      213: -4267927783225455045
+    second: chocoAnim_29
+  - first:
+      213: 6919872586046603390
+    second: chocoAnim_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: chocoAnim_0
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 267
+        width: 199
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447047b2efa0d6b70800000000000000
+      internalID: 8893776925893592900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chocoAnim_1
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 251
+        width: 199
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 31, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d801c02a5603acbb0800000000000000
+      internalID: -4915062830252945267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chocoAnim_2
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 287
+        width: 154
+        height: 214
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d79b35f1b742b60800000000000000
+      internalID: 7720431035698740485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chocoAnim_3
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 255
+        width: 199
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 20, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c3d8c1efd2c6910800000000000000
+      internalID: 1831889717856910378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chocoAnim_4
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 13
+        width: 199
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b35ea22b3078ba0800000000000000
+      internalID: -6086892307609207986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chocoAnim_5
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 1
+        width: 199
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac4245c33e0555b0800000000000000
+      internalID: -5380378564308611924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chocoAnim_6
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 0
+        width: 275
+        height: 268
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b0d1c2b7c1397a0800000000000000
+      internalID: -6371717732452463786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8d033060b0491684483ebc1fa45584e5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":2.0},"gridSpriteSize":{"x":199.0,"y":250.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      chocoAnim_0: 8893776925893592900
+      chocoAnim_1: -4915062830252945267
+      chocoAnim_2: 7720431035698740485
+      chocoAnim_3: 1831889717856910378
+      chocoAnim_4: -6086892307609207986
+      chocoAnim_5: -5380378564308611924
+      chocoAnim_6: -6371717732452463786
+      chocoAnim_7: 7667700004897229836
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -3,8 +3,13 @@ using UnityEngine.InputSystem;
 
 public class PlayerLootDrop : MonoBehaviour
 {
-    [SerializeField] private InventoryList inventory;
     private ItemSlot nearbyLoot;
+    private InventoryList inventory;
+
+    private void Awake()
+    {
+        inventory = InventoryList.Instance;
+    }
 
     private void OnTriggerEnter2D(Collider2D other)
     {

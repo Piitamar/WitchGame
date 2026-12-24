@@ -26,9 +26,9 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private Health health;
 
     //attack settings
-    [SerializeField] private float attackCooldown = 1f;
+    [SerializeField] private float attackCooldown = 0f;
     private float nextAttackTime = 0f;
-    public event Action OnAttack;    
+    public event Action OnAttack;
 
     private void OnEnable()
     {
@@ -75,12 +75,15 @@ public class PlayerController : MonoBehaviour
 
     public void onCast(InputAction.CallbackContext ctx)
     {
-        if (!ctx.performed) return;
+        //if (!ctx.performed) return;
+        Debug.Log("Is Dead: " + health.isDead);
+        if (health.isDead) return;
         if (Time.time < nextAttackTime) return;
 
-        animator.SetTrigger("cast");
+        //animator.SetTrigger("cast");
 
         nextAttackTime = Time.time + attackCooldown;
+        OnAttack?.Invoke();
     }
 
     public void CastEvent()

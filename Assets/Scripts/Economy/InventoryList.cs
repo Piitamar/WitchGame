@@ -4,6 +4,20 @@ using UnityEngine;
 public class InventoryList : MonoBehaviour
 {
     public List<InventorySlot> slots = new List<InventorySlot>();
+    public static InventoryList Instance;
+
+    private void Awake()
+    {
+        if (Instance == null)
+        {
+            Instance = this;
+            DontDestroyOnLoad(gameObject);
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
+    }
 
     public void AddItem(InventorySlot newSlot)
     {

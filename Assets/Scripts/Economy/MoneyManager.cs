@@ -1,8 +1,10 @@
+using System;
 using UnityEngine;
 
 public class MoneyManager : MonoBehaviour
 {
     public int money { get; internal set; } = 1000;
+    public event Action notEnoughMoney;
 
     public void AddMoney(int amount)
     {
@@ -19,6 +21,7 @@ public class MoneyManager : MonoBehaviour
         else
         {
             Debug.LogWarning("Not enough money to subtract the specified amount.");
+            notEnoughMoney?.Invoke();
             return false;
         }
     }

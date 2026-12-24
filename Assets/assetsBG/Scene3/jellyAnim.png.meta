@@ -1,0 +1,371 @@
+fileFormatVersion: 2
+guid: 82c035ad40f6bf24d916483d852178cf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7477962516667613610
+    second: jellyAnim_0
+  - first:
+      213: 7882665826590760325
+    second: jellyAnim_1
+  - first:
+      213: 1276464162100922985
+    second: jellyAnim_2
+  - first:
+      213: -1765759008951688402
+    second: jellyAnim_3
+  - first:
+      213: 2399861615465401427
+    second: jellyAnim_4
+  - first:
+      213: -2663340237692665752
+    second: jellyAnim_5
+  - first:
+      213: -4225447042399690529
+    second: jellyAnim_6
+  - first:
+      213: -3832667196445038545
+    second: jellyAnim_7
+  - first:
+      213: -2876634919669950740
+    second: jellyAnim_8
+  - first:
+      213: 7643441081375117741
+    second: jellyAnim_9
+  - first:
+      213: -7378418421215560877
+    second: jellyAnim_10
+  - first:
+      213: -1526122173164926325
+    second: jellyAnim_11
+  - first:
+      213: -67576891025751632
+    second: jellyAnim_12
+  - first:
+      213: -5374266707111611565
+    second: jellyAnim_13
+  - first:
+      213: -7295900576934186582
+    second: jellyAnim_14
+  - first:
+      213: 6513515950433479512
+    second: jellyAnim_15
+  - first:
+      213: -7640765089078714500
+    second: jellyAnim_16
+  - first:
+      213: 9162943224643894847
+    second: jellyAnim_17
+  - first:
+      213: -4284647436173013521
+    second: jellyAnim_18
+  - first:
+      213: -118032423473479912
+    second: jellyAnim_19
+  - first:
+      213: -4075426176723452208
+    second: jellyAnim_20
+  - first:
+      213: -3302114515919120287
+    second: jellyAnim_21
+  - first:
+      213: -1433831155490017302
+    second: jellyAnim_22
+  - first:
+      213: 8574460034682693344
+    second: jellyAnim_23
+  - first:
+      213: 7136619829471718040
+    second: jellyAnim_24
+  - first:
+      213: 5505964964944629374
+    second: jellyAnim_25
+  - first:
+      213: -8272931687543439800
+    second: jellyAnim_26
+  - first:
+      213: -912502516779435648
+    second: jellyAnim_27
+  - first:
+      213: 2815157901197510498
+    second: jellyAnim_28
+  - first:
+      213: -6157792051950401248
+    second: jellyAnim_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: jellyAnim_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 229
+        width: 186
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e375606b0f83890800000000000000
+      internalID: -7477962516667613610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyAnim_1
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 234
+        width: 208
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d9d0d1ecad46d60800000000000000
+      internalID: 7882665826590760325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyAnim_2
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 234
+        width: 186
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96aca867469e6b110800000000000000
+      internalID: 1276464162100922985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyAnim_3
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 234
+        width: 186
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e232d786983ce77e0800000000000000
+      internalID: -1765759008951688402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyAnim_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 263
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c09eb9c650e4120800000000000000
+      internalID: 2399861615465401427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyAnim_5
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 254
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86003503a2ae90bd0800000000000000
+      internalID: -2663340237692665752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyAnim_6
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 0
+        width: 186
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0aa846d423c55c0800000000000000
+      internalID: -4225447042399690529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6138bef1d28e4284f91d464ce8fbf4f4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":2.0},"gridSpriteSize":{"x":186.0,"y":234.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      jellyAnim_0: -7477962516667613610
+      jellyAnim_1: 7882665826590760325
+      jellyAnim_2: 1276464162100922985
+      jellyAnim_3: -1765759008951688402
+      jellyAnim_4: 2399861615465401427
+      jellyAnim_5: -2663340237692665752
+      jellyAnim_6: -4225447042399690529
+      jellyAnim_7: -3832667196445038545
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

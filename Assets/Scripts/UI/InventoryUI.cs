@@ -4,11 +4,16 @@ using UnityEngine.UI;
 
 public class InventoryUI : MonoBehaviour
 {
-    [SerializeField] private InventoryList list;
+    private InventoryList inventory;
     [SerializeField] private Transform slotsParent;
     [SerializeField] private GameObject panel;
 
     void Start() => panel.SetActive(false);
+
+    private void Awake()
+    {
+        inventory = InventoryList.Instance;
+    }
 
     void OnEnable()
     {
@@ -18,10 +23,10 @@ public class InventoryUI : MonoBehaviour
             Image icon = slot.GetChild(0).GetComponent<Image>();
             TMP_Text count = slot.GetComponentInChildren<TMP_Text>(true);
 
-            bool hasItem = i < list.slots.Count;
+            bool hasItem = i < inventory.slots.Count;
             icon.enabled = hasItem;
-            if (hasItem) icon.sprite = list.slots[i].item.Icon;
-            if (count) count.text = hasItem ? list.slots[i].quantity.ToString() : "";
+            if (hasItem) icon.sprite = inventory.slots[i].item.Icon;
+            if (count) count.text = hasItem ? inventory.slots[i].quantity.ToString() : "";
         }
     }
 
