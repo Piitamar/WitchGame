@@ -14,4 +14,9 @@ public class IndigrientSlot : MonoBehaviour
         name.text = ingredient.item.Name;
         quantity.text = ingredient.amount.ToString();
     }
+
+    public void UpdateAmount(int amount)
+    {
+        quantity.text = amount.ToString();
+    }
 }

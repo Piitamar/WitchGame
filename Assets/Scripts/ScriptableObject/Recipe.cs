@@ -14,5 +14,6 @@ public class Recipe : ScriptableObject
 {
     public string recipeName;
     public Sprite icon;
+    public ItemData resultItem;
     public List<Ingredient> ingredients = new();
 }

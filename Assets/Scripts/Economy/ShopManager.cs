@@ -13,10 +13,12 @@ public class ShopManager : MonoBehaviour
     public int totalCharge;
     public event Action onChargeUpdated;
     public MoneyManager moneyManager;
-  
 
-    private void Start()
+    private InventoryList inventoryList;
+
+    private void Awake()
     {
+        inventoryList = InventoryList.Instance;
         foreach (var shopItem in shopItems)
         {
             GameObject shopItemUIObject =
@@ -34,13 +36,26 @@ public class ShopManager : MonoBehaviour
         cartItems.Add(shopItem);
         totalCharge += shopItem.price;
         onChargeUpdated?.Invoke();
+       
     }
 
     public void Checkout()
     {
         bool checkout = moneyManager.SubtractMoney(totalCharge);
+
         if (checkout)
         {
+            // Add purchased items to inventory
+            foreach (var cartItem in cartItems)
+            {
+                inventoryList.AddItem(new InventorySlot
+                {
+                    item = cartItem.shopItem,
+                    quantity = 1
+                });
+            }
+
+            // Clear cart after adding items
             cartItems.Clear();
             totalCharge = 0;
             onChargeUpdated?.Invoke();
@@ -50,5 +65,5 @@ public class ShopManager : MonoBehaviour
             Debug.LogWarning("Not enough money to complete the checkout.");
         }
     }
-        
+
 }

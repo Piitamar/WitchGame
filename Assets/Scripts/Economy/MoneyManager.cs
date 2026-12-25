@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class MoneyManager : MonoBehaviour
 {
-    public int money { get; internal set; } = 1000;
+    public int money { get; internal set; } = 10000;
     public event Action notEnoughMoney;
 
     public void AddMoney(int amount)
