@@ -12,13 +12,19 @@ public class ShopManager : MonoBehaviour
     [SerializeField] private List<ShopItemRuntime> cartItems = new ();
     public int totalCharge;
     public event Action onChargeUpdated;
-    public MoneyManager moneyManager;
-
+    private MoneyManager moneyManager;
     private InventoryList inventoryList;
+
+    private void Start()
+    {
+        moneyManager = MoneyManager.Instance;
+        inventoryList = InventoryList.Instance;
+        Debug.Log($"ShopManager initialized. Money: {moneyManager.money}, Inventory slots: {inventoryList.slots.Count}");
+
+    }
 
     private void Awake()
     {
-        inventoryList = InventoryList.Instance;
         foreach (var shopItem in shopItems)
         {
             GameObject shopItemUIObject =

@@ -5,6 +5,22 @@ public class MoneyManager : MonoBehaviour
 {
     public int money { get; internal set; } = 10000;
     public event Action notEnoughMoney;
+    public static MoneyManager Instance;
+
+    private void Awake()
+    {
+        Debug.Log($"Money Awake | ID: {GetInstanceID()} | Money: {money}");
+
+        if (Instance == null)
+        {
+            Instance = this;
+            DontDestroyOnLoad(gameObject);
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
+    }
 
     public void AddMoney(int amount)
     {

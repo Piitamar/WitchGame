@@ -152,3 +152,5 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CollectMushrooms
   vfxPrefab: {fileID: 122316718100982407, guid: 9ac3e976d623fb348bfc3fbc383970e4, type: 3}
+  inventoryList: {fileID: 0}
+  mushroomItem: {fileID: 11400000, guid: 795accfb012b29a46a52e2f68bdf7792, type: 2}
