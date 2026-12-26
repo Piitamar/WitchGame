@@ -12,6 +12,7 @@ public class ShopManager : MonoBehaviour
     [SerializeField] private List<ShopItemRuntime> cartItems = new ();
     public int totalCharge;
     public event Action onChargeUpdated;
+    public event Action onCheckoutCompleted;
     private MoneyManager moneyManager;
     private InventoryList inventoryList;
 
@@ -47,11 +48,8 @@ public class ShopManager : MonoBehaviour
 
     public void Checkout()
     {
-        bool checkout = moneyManager.SubtractMoney(totalCharge);
-
-        if (checkout)
+        if (moneyManager.SubtractMoney(totalCharge))
         {
-            // Add purchased items to inventory
             foreach (var cartItem in cartItems)
             {
                 inventoryList.AddItem(new InventorySlot
@@ -60,16 +58,21 @@ public class ShopManager : MonoBehaviour
                     quantity = 1
                 });
             }
-
-            // Clear cart after adding items
-            cartItems.Clear();
-            totalCharge = 0;
-            onChargeUpdated?.Invoke();
         }
         else
         {
             Debug.LogWarning("Not enough money to complete the checkout.");
         }
+
+        ClearCart(); 
+        onCheckoutCompleted?.Invoke();
+    }
+
+    private void ClearCart()
+    {
+        cartItems.Clear();
+        totalCharge = 0;
+        onChargeUpdated?.Invoke();
     }
 
 }

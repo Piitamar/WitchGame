@@ -26,11 +26,25 @@ public class ShopItemUI : MonoBehaviour
 
         buyButton.onClick.RemoveAllListeners();
         buyButton.onClick.AddListener(OnBuyButtonClicked);
+
+        manager.onCheckoutCompleted += ResetQuantity;
     }
 
     public void OnBuyButtonClicked()
     {
         shopManager.AddToCart(currentItem);
+        currentItem.quantity += 1;
+        itemQuantity.text = currentItem.quantity.ToString();
+    }
+    private void ResetQuantity()
+    {
+        currentItem.quantity = 0;
+        itemQuantity.text = "0";
+    }
+
+    private void OnDestroy()
+    {
+        if (shopManager != null) shopManager.onCheckoutCompleted -= ResetQuantity;
     }
 
 }
